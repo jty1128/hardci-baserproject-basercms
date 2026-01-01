@@ -13,11 +13,7 @@ name: Test
 
 on:
   push:
-    tags-ignore:
-      - '**'
-    branches:
-      - '*.x'
-  pull_request:
+    branches: ["hardci300-*"]
 
 concurrency:
   group: test-${{ github.ref }}
